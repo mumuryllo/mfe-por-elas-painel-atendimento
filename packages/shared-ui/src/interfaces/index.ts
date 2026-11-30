@@ -25,10 +25,15 @@ export interface Evento {
   horaFim: string;
 }
 
+export interface ServicoAtendimento {
+  id: string;
+  nome: string;
+  status: StatusAtendimento;
+}
+
 export interface MulherAtendimento {
   id: string;
   eventoId: string;
   nome: string;
-  servicos: string[];
-  status: StatusAtendimento;
+  servicos: ServicoAtendimento[];
 }
